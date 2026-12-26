@@ -1,0 +1,4 @@
+interface:
+  display_name: "Frost Lake Coach"
+  short_description: "Build a first Q-learning agent one prompt at a time"
+  default_prompt: "Use $frost-lake-coach to guide me through the first Frost Lake checkpoint."
